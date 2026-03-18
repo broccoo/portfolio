@@ -3,16 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio - Broccoo</title>
+    <title>Chris Mbaii - Full-Stack Developer & Digital Marketing Consultant</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
     <nav class="navbar">
         <div class="container">
-            <div class="logo">Portfolio</div>
+            <div class="logo">Chris Mbaii</div>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -21,37 +23,178 @@
 
     <section id="home" class="hero">
         <div class="container">
-            <h1>Welcome to My Portfolio</h1>
-            <p>Crafting amazing digital experiences</p>
-            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <h1>Chris Mbaii</h1>
+            <p class="subtitle">Full-Stack Web & Mobile App Developer</p>
+            <p class="tagline">Digital Marketing Consultant | AI Systems Integration Specialist</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                <a href="#projects" class="btn btn-secondary">View My Work</a>
+            </div>
+            <div class="social-links">
+                <a href="https://wa.me/254712665995?text=Hi%20Chris%2C%20I%20would%20like%20to%20discuss%20a%20project%20with%20you" class="social-icon whatsapp" target="_blank" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
         </div>
     </section>
 
     <section id="about" class="about">
         <div class="container">
             <h2>About Me</h2>
-            <p>I'm a passionate developer and designer dedicated to creating beautiful, functional web experiences. With a focus on clean code and user-centered design, I bring ideas to life.</p>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm <strong>Chris Mbaii</strong>, a passionate and innovative professional with a Diploma in Information & Communication Technology (ICT). I specialize in building robust, scalable solutions across web and mobile platforms.</p>
+                    
+                    <div class="credentials">
+                        <div class="credential-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <p><strong>Diploma in ICT</strong></p>
+                        </div>
+                        <div class="credential-item">
+                            <i class="fas fa-code"></i>
+                            <p><strong>Full-Stack Developer</strong><br>Web & Mobile Apps</p>
+                        </div>
+                        <div class="credential-item">
+                            <i class="fas fa-chart-line"></i>
+                            <p><strong>Digital Marketing</strong><br>Consultant</p>
+                        </div>
+                        <div class="credential-item">
+                            <i class="fas fa-brain"></i>
+                            <p><strong>AI Systems</strong><br>Integration Specialist</p>
+                        </div>
+                    </div>
+
+                    <p>With expertise in multiple domains, I bring a unique perspective to every project—combining technical excellence with strategic digital marketing insights and cutting-edge AI integration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Technical Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-globe"></i> Web Development</h3>
+                    <ul>
+                        <li>HTML5, CSS3, JavaScript</li>
+                        <li>React, Vue.js, Angular</li>
+                        <li>Node.js, Express.js</li>
+                        <li>REST APIs & GraphQL</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-mobile-alt"></i> Mobile Development</h3>
+                    <ul>
+                        <li>React Native</li>
+                        <li>Flutter</li>
+                        <li>Mobile UI/UX Design</li>
+                        <li>Cross-platform Development</li>
+                        <li>App Performance Optimization</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Backend & Databases</h3>
+                    <ul>
+                        <li>Python, PHP, Java</li>
+                        <li>MongoDB, PostgreSQL, MySQL</li>
+                        <li>Cloud Services (AWS, Firebase)</li>
+                        <li>Server Architecture</li>
+                        <li>Database Optimization</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-robot"></i> AI Integration</h3>
+                    <ul>
+                        <li>Machine Learning Models</li>
+                        <li>AI API Integration</li>
+                        <li>Natural Language Processing</li>
+                        <li>Computer Vision</li>
+                        <li>System Automation</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-megaphone"></i> Digital Marketing</h3>
+                    <ul>
+                        <li>SEO & SEM Strategy</li>
+                        <li>Social Media Marketing</li>
+                        <li>Content Marketing</li>
+                        <li>Email Campaigns</li>
+                        <li>Analytics & Conversion Optimization</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
+                    <ul>
+                        <li>Git & Version Control</li>
+                        <li>Docker & Containerization</li>
+                        <li>CI/CD Pipelines</li>
+                        <li>Agile Development</li>
+                        <li>Project Management Tools</li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </section>
 
     <section id="projects" class="projects">
         <div class="container">
-            <h2>My Projects</h2>
+            <h2>Featured Projects</h2>
             <div class="grid">
                 <div class="project-card">
-                    <h3>Project One</h3>
-                    <p>A responsive web application built with modern technologies</p>
-                    <a href="#" class="btn">Learn More</a>
+                    <div class="project-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-Commerce Platform</h3>
+                    <p class="tech-stack">React | Node.js | MongoDB | Stripe API</p>
+                    <p>Full-stack e-commerce solution with product management, shopping cart, payment integration, and admin dashboard. Implemented AI-powered product recommendations.</p>
+                    <a href="#" class="btn">View Project</a>
                 </div>
                 <div class="project-card">
-                    <h3>Project Two</h3>
-                    <p>An interactive tool designed to solve real-world problems</p>
-                    <a href="#" class="btn">Learn More</a>
+                    <div class="project-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Fitness App</h3>
+                    <p class="tech-stack">React Native | Firebase | AI ML</p>
+                    <p>Cross-platform fitness tracking mobile app with AI-powered workout recommendations, nutrition tracking, and real-time progress analytics integration.</p>
+                    <a href="#" class="btn">View Project</a>
                 </div>
                 <div class="project-card">
-                    <h3>Project Three</h3>
-                    <p>A full-stack application showcasing my technical expertise</p>
-                    <a href="#" class="btn">Learn More</a>
+                    <div class="project-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Digital Marketing Dashboard</h3>
+                    <p class="tech-stack">Vue.js | Python | Google Analytics API</p>
+                    <p>Comprehensive marketing analytics dashboard integrating social media, email, and web analytics. Automated reporting and AI-driven insights for campaign optimization.</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI Chatbot System</h3>
+                    <p class="tech-stack">Python | NLP | Flask | React</p>
+                    <p>Intelligent customer service chatbot with natural language processing capabilities. Trained for multi-language support with seamless integration into existing systems.</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>SaaS Management Platform</h3>
+                    <p class="tech-stack">Angular | Node.js | AWS | PostgreSQL</p>
+                    <p>Enterprise-level SaaS platform with user management, subscription billing, and advanced reporting features. Includes AI-powered usage prediction and cost optimization.</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-pencil-alt"></i>
+                    </div>
+                    <h3>Content Management System</h3>
+                    <p class="tech-stack">Next.js | Headless CMS | GraphQL</p>
+                    <p>Modern CMS with built-in SEO optimization, content scheduling, and AI-powered content suggestions for digital marketing teams.</p>
+                    <a href="#" class="btn">View Project</a>
                 </div>
             </div>
         </div>
@@ -59,14 +202,82 @@
 
     <section id="contact" class="contact">
         <div class="container">
-            <h2>Get In Touch</h2>
-            <p>Feel free to reach out to me on <a href="https://github.com/broccoo">GitHub</a> or connect with me elsewhere!</p>
+            <h2>Let's Work Together</h2>
+            <p>Have a project in mind? I'm available for collaborations, consultations, and innovative solutions.</p>
+            
+            <div class="contact-methods">
+                <a href="https://wa.me/254712665995?text=Hi%20Chris%2C%20I%20have%20a%20project%20I%27d%20like%20to%20discuss%20with%20you" class="contact-card whatsapp-contact" target="_blank">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>+254 712 665 995</p>
+                    <p class="contact-label">Click to message me directly</p>
+                </a>
+                
+                <div class="contact-card email-contact">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>chris@example.com</p>
+                    <p class="contact-label">For formal inquiries</p>
+                </div>
+
+                <div class="contact-card location-contact">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Location</h3>
+                    <p>Kenya</p>
+                    <p class="contact-label">Available for remote work</p>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Prefer WhatsApp?</h3>
+                <p>Get a quick response and discuss your project requirements in real-time.</p>
+                <a href="https://wa.me/254712665995?text=Hi%20Chris%2C%20I%20have%20a%20project%20I%27d%20like%20to%20discuss%20with%20you" class="btn btn-primary whatsapp-btn" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Start WhatsApp Chat
+                </a>
+            </div>
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Chris Mbaii</h4>
+                    <p>Full-Stack Developer & Digital Marketing Consultant</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="footer-social">
+                        <a href="https://wa.me/254712665995" target="_blank" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" target="_blank" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" target="_blank" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Chris Mbaii. All rights reserved. | Full-Stack Developer | Digital Marketing | AI Integration</p>
+            </div>
         </div>
     </footer>
 

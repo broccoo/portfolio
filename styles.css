@@ -57,6 +57,33 @@ body {
     letter-spacing: -0.5px;
 }
 
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 6px;
+}
+
+.nav-toggle span {
+    width: 25px;
+    height: 3px;
+    background: var(--text-color);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.nav-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(10px, 10px);
+}
+
+.nav-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
 .nav-links {
     display: flex;
     list-style: none;
@@ -69,6 +96,7 @@ body {
     font-weight: 500;
     transition: color 0.3s ease;
     position: relative;
+    padding: 8px 0;
 }
 
 .nav-links a:hover {
@@ -663,14 +691,53 @@ footer {
 
 /* ==================== Responsive Design ==================== */
 @media (max-width: 768px) {
+    .nav-toggle {
+        display: flex;
+    }
+
     .navbar .container {
-        flex-direction: column;
-        gap: 1rem;
+        flex-direction: row;
+        gap: 0;
     }
 
     .nav-links {
-        gap: 1.5rem;
-        font-size: 0.9rem;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        gap: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links.active {
+        max-height: 500px;
+    }
+
+    .nav-links li {
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-links li:last-child {
+        border-bottom: none;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 1rem 20px;
+        font-size: 1rem;
+    }
+
+    .nav-links a::after {
+        display: none;
+    }
+
+    .hero {
+        padding: 60px 0;
     }
 
     .hero h1 {
@@ -693,26 +760,83 @@ footer {
     .hero-buttons .btn {
         width: 100%;
         max-width: 300px;
+        padding: 14px 25px;
+    }
+
+    .social-links {
+        gap: 1rem;
+    }
+
+    .social-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
+    }
+
+    section {
+        padding: 60px 0;
     }
 
     section h2 {
         font-size: 2rem;
+        margin-bottom: 2.5rem;
     }
 
     .grid {
         grid-template-columns: 1fr;
+        gap: 1.5rem;
     }
 
     .credentials {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .skill-category {
+        padding: 1.5rem;
     }
 
     .skills-grid {
         grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .project-card {
+        padding: 1.5rem;
+    }
+
+    .project-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+
+    .project-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .project-card p {
+        font-size: 0.95rem;
     }
 
     .contact-methods {
         grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .contact-card {
+        padding: 2rem 1.5rem;
+        min-height: auto;
+    }
+
+    .contact-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+    }
+
+    .contact-card h3 {
+        font-size: 1.2rem;
     }
 
     .cta-section {
@@ -723,18 +847,59 @@ footer {
         font-size: 1.3rem;
     }
 
+    .cta-section p {
+        font-size: 1rem;
+    }
+
+    .whatsapp-btn {
+        width: 100%;
+        padding: 14px 25px;
+    }
+
+    footer {
+        padding: 2.5rem 0 1.5rem;
+    }
+
     .footer-content {
         grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .footer-section h4 {
+        font-size: 1rem;
+    }
+
+    .footer-section p {
+        font-size: 0.9rem;
+    }
+
+    .footer-social {
+        gap: 0.8rem;
+    }
+
+    .footer-social a {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
     }
 }
 
 @media (max-width: 480px) {
+    .navbar .container {
+        padding: 1rem 15px;
+    }
+
+    .logo {
+        font-size: 1.3rem;
+    }
+
     .hero {
-        padding: 60px 0;
+        padding: 40px 0;
     }
 
     .hero h1 {
         font-size: 1.8rem;
+        margin-bottom: 0.5rem;
     }
 
     .hero .subtitle {
@@ -743,22 +908,199 @@ footer {
 
     .hero .tagline {
         font-size: 0.9rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .hero-buttons {
+        margin-bottom: 2rem;
+    }
+
+    .hero-buttons .btn {
+        font-size: 0.9rem;
+        padding: 12px 20px;
+        max-width: 280px;
+    }
+
+    .social-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
     }
 
     section {
-        padding: 50px 0;
+        padding: 40px 0;
     }
 
     section h2 {
-        font-size: 1.6rem;
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
     }
 
-    .project-card {
-        padding: 1.5rem;
+    section h2::after {
+        width: 60px;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .about-text p {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .credentials {
+        grid-template-columns: 1fr;
+        gap: 1rem;
     }
 
     .credential-item {
+        padding: 1.5rem 1rem;
+    }
+
+    .credential-item i {
+        font-size: 2rem;
+    }
+
+    .skill-category {
+        padding: 1.2rem;
+        border-left-width: 3px;
+    }
+
+    .skill-category h3 {
+        font-size: 1rem;
+    }
+
+    .skill-category li {
+        font-size: 0.9rem;
+        padding: 0.4rem 0;
+    }
+
+    .project-card {
+        padding: 1.2rem;
+    }
+
+    .project-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+    }
+
+    .project-card h3 {
+        font-size: 1rem;
+    }
+
+    .tech-stack {
+        font-size: 0.8rem;
+    }
+
+    .project-card p {
+        font-size: 0.9rem;
+    }
+
+    .project-card .btn {
+        font-size: 0.85rem;
+        padding: 10px 15px;
+    }
+
+    .contact {
+        padding: 40px 0;
+    }
+
+    .contact > .container > p {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .contact-card {
+        padding: 1.5rem 1.2rem;
+    }
+
+    .contact-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .contact-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .contact-card p {
+        font-size: 0.95rem;
+    }
+
+    .cta-section {
         padding: 1.5rem;
+        margin-top: 2rem;
+    }
+
+    .cta-section h3 {
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .cta-section p {
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .whatsapp-btn {
+        font-size: 0.9rem;
+        padding: 12px 20px;
+    }
+
+    .whatsapp-btn i {
+        margin-right: 6px;
+    }
+
+    footer {
+        padding: 2rem 0 1rem;
+    }
+
+    .footer-section h4 {
+        font-size: 0.95rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .footer-section p {
+        font-size: 0.85rem;
+    }
+
+    .footer-section ul li {
+        margin-bottom: 0.6rem;
+    }
+
+    .footer-section ul li a {
+        font-size: 0.85rem;
+    }
+
+    .footer-social {
+        gap: 0.6rem;
+    }
+
+    .footer-social a {
+        width: 32px;
+        height: 32px;
+        font-size: 0.95rem;
+    }
+
+    .footer-bottom {
+        padding-top: 1.5rem;
+        font-size: 0.8rem;
+    }
+
+    /* Touch-friendly elements */
+    .btn {
+        min-height: 44px;
+    }
+
+    .nav-links a {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
     }
 }
 
